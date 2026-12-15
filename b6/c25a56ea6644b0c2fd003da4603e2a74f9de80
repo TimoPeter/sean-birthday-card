@@ -1,0 +1,51 @@
+.github/workflows/deploy.yml
+  s_db77a65f0199d1::t_88629a68059f49 1-46
+.gitignore
+  s_db77a65f0199d1::t_48ce1185500950 1-5
+index.html
+  s_db77a65f0199d1::t_8b977f347435c4 1-22
+package-lock.json
+  s_db77a65f0199d1::t_86edc08281c93c 1-1896
+package.json
+  s_db77a65f0199d1::t_5e3a51d468360d 1-24
+src/App.tsx
+  s_db77a65f0199d1::t_1976d00e6b235b 1-51
+src/components/GreetingStage.tsx
+  s_db77a65f0199d1::t_18cc21103d42a6 1-13
+src/components/IntroStage.tsx
+  s_db77a65f0199d1::t_300a03aed213da 1-57
+src/components/NextButton.tsx
+  s_db77a65f0199d1::t_49a459ea5044dc 1-22
+src/components/PartyStage.tsx
+  s_db77a65f0199d1::t_28257d89184004 1-171
+src/components/TwistStage.tsx
+  s_db77a65f0199d1::t_4fbe5189a5e2b6 1-9
+src/config/cardConfig.ts
+  s_db77a65f0199d1::t_9883e23d09ed27 1-95
+src/main.tsx
+  s_db77a65f0199d1::t_161bc9c0f5ee4e 1-10
+src/styles/index.css
+  s_db77a65f0199d1::t_2c010ff82c011d 1-810
+tsconfig.json
+  s_db77a65f0199d1::t_821f8b983ae126 1-20
+vercel.json
+  s_db77a65f0199d1::t_ec27f4f19dd36e 1-5
+vite.config.ts
+  s_db77a65f0199d1::t_c85064bf31f5d1 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.18",
+  "base_commit_sha": "b6c25a56ea6644b0c2fd003da4603e2a74f9de80",
+  "prompts": {},
+  "sessions": {
+    "s_db77a65f0199d1": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "s_db77a65f0199d1",
+        "model": "unknown"
+      },
+      "human_author": "Timo Peter <timo.peter@wooga.net>"
+    }
+  }
+}
