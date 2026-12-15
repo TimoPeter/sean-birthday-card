@@ -1,0 +1,25 @@
+.gitignore
+  s_1841846dfb92e7::t_fdfc43bec40271 1
+assets/index-Dt70TwYZ.css
+  s_1841846dfb92e7::t_052f6e098bd6af 1
+assets/index-TtpC7Lm8.js
+  s_1841846dfb92e7::t_35eb6f788cac06 1-50
+index.html
+  s_1841846dfb92e7::t_d4690081129369 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.18",
+  "base_commit_sha": "6f3562def29bbe424e10497bcae06f5583af2d3b",
+  "prompts": {},
+  "sessions": {
+    "s_1841846dfb92e7": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "s_1841846dfb92e7",
+        "model": "unknown"
+      },
+      "human_author": "Timo Peter <timo.peter@wooga.net>"
+    }
+  }
+}
